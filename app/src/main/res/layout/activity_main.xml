@@ -355,7 +355,7 @@
                     android:layout_height="wrap_content" />
 
                 <TextView
-                    android:text="Learn & Quiz"
+                    android:text="Learn &amp; Quiz"
                     android:textStyle="bold"
                     android:textColor="#004D25"
                     android:textSize="14sp"
